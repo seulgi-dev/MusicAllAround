@@ -1,0 +1,27 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --color-brand: #FF570A;
+  --color-brand-muted: #C2410C;
+  --color-brand-light: #FFF5F0;
+  --color-brand-dark: #852D05;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-stone-900 bg-stone-50;
+    text-rendering: optimizeLegibility;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
